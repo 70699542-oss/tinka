@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Juego La Tinka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <p id="mensaje"></p>
+        <p id="jugador">Jugador 1</p>
+    
+        <div class="creditos">
+          <label>Créditos:</label>
+          <input type="number" id="credito" readonly value="100">
+        </div>
+    
+        <p id="ganadores">Ganadores:</p>
+        <div id="botones"></div>
+    
+        <div class="resultados">
+          <p id="elegidos">Elegidos:</p>
+          <p id="coincidencias">Coincidencias:</p>
+          <p id="premios">Premios:</p>
+        </div>
+    
+        <div class="acciones">
+          <button id="sorteo">Sortear</button>
+          <button id="limpiar">Limpiar</button>
+          <button id="reiniciar">Reiniciar juego</button>
+        </div>
+      </div>
+
+  <script src="style.js"></script>
+</body>
+</html>
